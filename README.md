@@ -62,5 +62,5 @@
 
 作者与联系人为 **JIN HANZHE**，邮箱 jinhanzhe09@gmail.com。来源检查、分析、起草和公开整理使用 OpenAI Codex，AI 不列为作者；不声称已完成人工逐项科学核查或独立团队复核。完整披露见 [AUTHORSHIP.md](AUTHORSHIP.md)。
 
-原创软件采用 [MIT](LICENSE)；本项目文档、图表及派生数据采用 [CC BY 4.0](LICENSE-CC-BY-4.0.txt)。原始实验数据的权利和署名归上游作者，详见 [LICENSING.md](LICENSING.md) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。使用本分析时，请同时引用本项目、[数据 DOI](https://doi.org/10.5281/zenodo.19361280) 和[原始论文](https://doi.org/10.1039/D6EY00106H)。公共仓库为 [SHIN09-git/pem-load-transfer-audit](https://github.com/SHIN09-git/pem-load-transfer-audit)，发布包见 [v1.0.0](https://github.com/SHIN09-git/pem-load-transfer-audit/releases/tag/v1.0.0)。本项目尚未申请 DOI。
+本分支中列明的自有程序、方法说明和 `research/` 下两份 DRT 研究笔记采用 [MITNC-1.1](LICENSE)。此前的 [MIT](LICENSE-MIT.txt) 和 [CC BY 4.0](LICENSE-CC-BY-4.0.txt) 授权保留，历史报告、图表及派生数据沿用原条款。原始实验数据的权利和署名归上游作者，详见 [LICENSING.md](LICENSING.md) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。使用本分析时，请同时引用本项目、[数据 DOI](https://doi.org/10.5281/zenodo.19361280) 和[原始论文](https://doi.org/10.1039/D6EY00106H)。公共仓库为 [SHIN09-git/pem-load-transfer-audit](https://github.com/SHIN09-git/pem-load-transfer-audit)，发布包见 [v1.0.0](https://github.com/SHIN09-git/pem-load-transfer-audit/releases/tag/v1.0.0)。本项目尚未申请 DOI。
 

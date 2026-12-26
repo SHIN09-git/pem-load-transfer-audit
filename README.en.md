@@ -33,7 +33,7 @@ The original research stage had not obtained the complete journal supplementary 
 
 Author/contact: JIN HANZHE, jinhanzhe09@gmail.com. OpenAI Codex assisted source checking, analysis, drafting and preparation; it is not an author. Completed human scientific verification and independent-team replication are not claimed. See [AUTHORSHIP.md](AUTHORSHIP.md).
 
-Original software: MIT. Project documentation, figures and derived tables: CC BY 4.0, subject to retained upstream attribution. The experimental data are by Steffen Brundiers and the associated study authors, not by the reanalysis author. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [LICENSING.md](LICENSING.md) and [CITATION.cff](CITATION.cff).
+[MITNC-1.1](LICENSE) covers the specified original programs, methods notes and both DRT notes under `research/`. Prior [MIT](LICENSE-MIT.txt) and [CC BY 4.0](LICENSE-CC-BY-4.0.txt) grants stand. Archived reports, figures and derived data retain their terms and credits. The experimental data are by Steffen Brundiers and the associated study authors, not by the reanalysis author. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [LICENSING.md](LICENSING.md) and [CITATION.cff](CITATION.cff).
 
 Please cite this reanalysis, the [fixed dataset](https://doi.org/10.5281/zenodo.19361280), and the [associated paper](https://doi.org/10.1039/D6EY00106H). Repository: [SHIN09-git/pem-load-transfer-audit](https://github.com/SHIN09-git/pem-load-transfer-audit). Release: [v1.0.0](https://github.com/SHIN09-git/pem-load-transfer-audit/releases/tag/v1.0.0). No project DOI has been assigned.
 

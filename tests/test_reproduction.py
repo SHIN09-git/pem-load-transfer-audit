@@ -1,4 +1,5 @@
-"""Regression checks for portable result comparison. Copyright 2026 JIN HANZHE; MIT."""
+"""Regression checks for portable result comparison. Copyright 2026 JIN HANZHE.
+MITNC-1.1 for this edition. Prior MIT grants remain. See LICENSING.md."""
 from copy import deepcopy
 import importlib.util
 from pathlib import Path

@@ -11,9 +11,7 @@ authors:
     given-names: HANZHE
     affiliation: "Independent Researcher, Chongqing, China"
     email: jinhanzhe09@gmail.com
-license:
-  - MIT
-  - CC-BY-4.0
+license-url: "https://github.com/SHIN09-git/pem-load-transfer-audit/blob/research/drt-band-identifiability-20261219/LICENSING.md"
 abstract: >
   Retrospective audit of high-to-low-load hydrogen-concentration prediction
   in four long-term PEM water electrolysis trajectories. Compares frozen
