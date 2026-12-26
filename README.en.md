@@ -1,7 +1,9 @@
 # PEM water electrolysis: load-transfer prediction audit
 
+> **[Source release v1.0.1](https://github.com/SHIN09-git/pem-load-transfer-audit/releases/tag/v1.0.1) · Licensing only.** [MITNC-1.1](LICENSE) applies to the [listed original contributions](LICENSING.md). Earlier grants and research results are unchanged.
+
 JIN HANZHE · Independent Researcher, Chongqing, China  
-GRC_LoadTransfer_01 · Release 1.0.0 · 2026-10-22  
+GRC_LoadTransfer_01 · Research release 1.0.0 · 2026-10-22  
 [中文](README.md) · [Reproduction](REPRODUCING.md) · [Validation](VALIDATION.md)
 
 This retrospective case study asks whether high-load anode outlet hydrogen concentration predicts the subsequent low-load concentration in long-term PEM water electrolysis. It uses the fixed [Zenodo 19361280 dataset](https://doi.org/10.5281/zenodo.19361280), with 547 paired cycles across four main membrane electrode assemblies (MEAs), one per configuration.
@@ -33,7 +35,7 @@ The original research stage had not obtained the complete journal supplementary 
 
 Author/contact: JIN HANZHE, jinhanzhe09@gmail.com. OpenAI Codex assisted source checking, analysis, drafting and preparation; it is not an author. Completed human scientific verification and independent-team replication are not claimed. See [AUTHORSHIP.md](AUTHORSHIP.md).
 
-Original software: MIT. Project documentation, figures and derived tables: CC BY 4.0, subject to retained upstream attribution. The experimental data are by Steffen Brundiers and the associated study authors, not by the reanalysis author. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [LICENSING.md](LICENSING.md) and [CITATION.cff](CITATION.cff).
+[MITNC-1.1](LICENSE) applies to the listed original programs and guides. Previous [MIT](LICENSE-MIT.txt) grants stand. Archived documentation, figures and derived tables retain [CC BY 4.0](LICENSE-CC-BY-4.0.txt) with upstream attribution. The experimental data are by Steffen Brundiers and the associated study authors, not by the reanalysis author. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [LICENSING.md](LICENSING.md) and [CITATION.cff](CITATION.cff).
 
-Please cite this reanalysis, the [fixed dataset](https://doi.org/10.5281/zenodo.19361280), and the [associated paper](https://doi.org/10.1039/D6EY00106H). Repository: [SHIN09-git/pem-load-transfer-audit](https://github.com/SHIN09-git/pem-load-transfer-audit). Release: [v1.0.0](https://github.com/SHIN09-git/pem-load-transfer-audit/releases/tag/v1.0.0). No project DOI has been assigned.
+Please cite this reanalysis, the [fixed dataset](https://doi.org/10.5281/zenodo.19361280), and the [associated paper](https://doi.org/10.1039/D6EY00106H). Repository: [SHIN09-git/pem-load-transfer-audit](https://github.com/SHIN09-git/pem-load-transfer-audit). Research release: [v1.0.0](https://github.com/SHIN09-git/pem-load-transfer-audit/releases/tag/v1.0.0). No project DOI has been assigned.
 

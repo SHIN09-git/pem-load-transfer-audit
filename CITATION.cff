@@ -2,18 +2,16 @@ cff-version: 1.2.0
 message: "Please cite this release and the original dataset and paper."
 type: software
 title: "PEM water electrolysis load-transfer prediction and recalibration audit"
-version: "1.0.0"
-date-released: "2026-10-22"
+version: "1.0.1"
+date-released: "2026-12-27"
 repository-code: "https://github.com/SHIN09-git/pem-load-transfer-audit"
-url: "https://github.com/SHIN09-git/pem-load-transfer-audit/releases/tag/v1.0.0"
+url: "https://github.com/SHIN09-git/pem-load-transfer-audit/releases/tag/v1.0.1"
 authors:
   - family-names: JIN
     given-names: HANZHE
     affiliation: "Independent Researcher, Chongqing, China"
     email: jinhanzhe09@gmail.com
-license:
-  - MIT
-  - CC-BY-4.0
+license-url: "https://github.com/SHIN09-git/pem-load-transfer-audit/blob/v1.0.1/LICENSING.md"
 abstract: >
   Retrospective audit of high-to-low-load hydrogen-concentration prediction
   in four long-term PEM water electrolysis trajectories. Compares frozen
