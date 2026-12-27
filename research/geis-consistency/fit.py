@@ -42,7 +42,7 @@ def solve_columns(y,r,grid):
     return result.x,v[:n]-v[n:]
 
 
-def separate(w,r,test,matrix):
+def separate(w,r,test,matrix,all_peaks=False):
     n = len(r)
     def objective(s):
         t = 1.-s
@@ -50,6 +50,11 @@ def separate(w,r,test,matrix):
         return ((w[n:]*x-w[:n]*t)/(t*t+x*x)).sum()
     val = matrix@w
     idx = np.flatnonzero((val[1:-1]>=val[:-2])&(val[1:-1]>val[2:])&(val[1:-1]>-1.e-4))+1
+    if all_peaks:
+        # A large supporting vector can have sharp interior peaks even if
+        # every point of the coarse mesh is far below zero.
+        idx = np.flatnonzero((val[1:-1]>=val[:-2])&(val[1:-1]>val[2:]))+1
+        idx = np.unique(np.r_[1,idx,len(test)-2])
     peaks = []
     for j in idx:
         res = minimize_scalar(objective,bounds=(test[j-1],test[j+1]),method="bounded",
