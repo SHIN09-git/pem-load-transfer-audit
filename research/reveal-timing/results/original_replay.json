@@ -1,0 +1,286 @@
+{
+  "status": "passed",
+  "mode": "full",
+  "started_at_utc": "2026-12-27T18:02:59.701323+00:00",
+  "finished_at_utc": "2026-12-27T18:08:11.192805+00:00",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "manifest_files": 90,
+  "frozen_files": 59,
+  "original_frozen_files_unchanged": 59,
+  "external_peer_review": false,
+  "raw_archive": {
+    "filename": "pem_water_electrolysis_degradation_data.zip",
+    "bytes": 199357168,
+    "md5": "b161b3a2eb0d655266bd13618da386a7",
+    "sha256": "ef15233374ece3af33a3f876a80d8a7c38c965dff122b884c6ebd39f391952e4"
+  },
+  "comparison": {
+    "csv_files": [
+      {
+        "path": "02_processed/characterization_tails.csv",
+        "rows": 448,
+        "columns": 21,
+        "finite_numeric_cells": 8946,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "02_processed/cycles.csv",
+        "rows": 1094,
+        "columns": 74,
+        "finite_numeric_cells": 74189,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": [
+          {
+            "column": "exp_r2",
+            "atol": 1e-08,
+            "max_absolute_difference": 0.0
+          }
+        ]
+      },
+      {
+        "path": "02_processed/gc_observations.csv",
+        "rows": 119198,
+        "columns": 16,
+        "finite_numeric_cells": 1294868,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "02_processed/stages.csv",
+        "rows": 3396,
+        "columns": 10,
+        "finite_numeric_cells": 27168,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/common_evaluation_cycles_scores.csv",
+        "rows": 288,
+        "columns": 11,
+        "finite_numeric_cells": 2304,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/cycles_without_immediate_OCV.csv",
+        "rows": 10,
+        "columns": 6,
+        "finite_numeric_cells": 50,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/exponential_fits.csv",
+        "rows": 547,
+        "columns": 18,
+        "finite_numeric_cells": 7646,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": [
+          {
+            "column": "exp_r2",
+            "atol": 1e-08,
+            "max_absolute_difference": 0.0
+          }
+        ]
+      },
+      {
+        "path": "04_results/exponential_profiles.csv",
+        "rows": 131586,
+        "columns": 8,
+        "finite_numeric_cells": 789516,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/exponential_sensitivity_summary.csv",
+        "rows": 12,
+        "columns": 7,
+        "finite_numeric_cells": 72,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/exponential_window_sensitivity.csv",
+        "rows": 1641,
+        "columns": 19,
+        "finite_numeric_cells": 24579,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": [
+          {
+            "column": "exp_r2",
+            "atol": 1e-08,
+            "max_absolute_difference": 0.0
+          }
+        ]
+      },
+      {
+        "path": "04_results/frozen_block_comparisons.csv",
+        "rows": 240,
+        "columns": 15,
+        "finite_numeric_cells": 2640,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/frozen_predictions.csv",
+        "rows": 19292,
+        "columns": 14,
+        "finite_numeric_cells": 135044,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/frozen_scores.csv",
+        "rows": 5616,
+        "columns": 13,
+        "finite_numeric_cells": 38792,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/high_internal_forecast.csv",
+        "rows": 546,
+        "columns": 8,
+        "finite_numeric_cells": 3276,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/history_sensitivity_scores.csv",
+        "rows": 240,
+        "columns": 12,
+        "finite_numeric_cells": 1920,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/load_growth_factors.csv",
+        "rows": 16,
+        "columns": 10,
+        "finite_numeric_cells": 144,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/measurement_uncertainty_scenarios.csv",
+        "rows": 4,
+        "columns": 8,
+        "finite_numeric_cells": 24,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/online_label_schedule.csv",
+        "rows": 280,
+        "columns": 7,
+        "finite_numeric_cells": 1400,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/online_predictions.csv",
+        "rows": 23856,
+        "columns": 18,
+        "finite_numeric_cells": 262416,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/online_scores.csv",
+        "rows": 5184,
+        "columns": 15,
+        "finite_numeric_cells": 46176,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/pair_exclusions.csv",
+        "rows": 5,
+        "columns": 5,
+        "finite_numeric_cells": 15,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/paired_block_comparisons.csv",
+        "rows": 672,
+        "columns": 18,
+        "finite_numeric_cells": 8736,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/phase_sensitivity_predictions.csv",
+        "rows": 65520,
+        "columns": 18,
+        "finite_numeric_cells": 720720,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/phase_sensitivity_scores.csv",
+        "rows": 12960,
+        "columns": 15,
+        "finite_numeric_cells": 116640,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/phase_sensitivity_summary.csv",
+        "rows": 24,
+        "columns": 6,
+        "finite_numeric_cells": 96,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      },
+      {
+        "path": "04_results/proposal_reproduction.csv",
+        "rows": 128,
+        "columns": 13,
+        "finite_numeric_cells": 1280,
+        "max_absolute_difference": 0.0,
+        "absolute_tolerance_overrides": []
+      }
+    ],
+    "json_files": [
+      "frozen_coefficients.json",
+      "independent_raw_audit.json",
+      "pairing_audit.json",
+      "raw_audit.json"
+    ],
+    "rtol": 1e-09,
+    "atol": 1e-12,
+    "exp_r2_atol": 1e-08,
+    "exp_r2_tables": [
+      "02_processed/cycles.csv",
+      "04_results/exponential_fits.csv",
+      "04_results/exponential_window_sensitivity.csv"
+    ],
+    "note": "Analysis mode copies extraction-dependent tables; full mode regenerates all compared tables."
+  },
+  "audit_subset": {
+    "cycle_rows": 1094,
+    "pairs_per_window": 547,
+    "score_rows_recomputed": 23760,
+    "equal_budget_prediction_slots": 14896
+  },
+  "upstream_commit": "c2b30b2c3cbddbb2a67cb6a747f1ce872c8a61af",
+  "step_exit_codes": {
+    "03_analysis/extract.py": 0,
+    "03_analysis/features.py": 0,
+    "03_analysis/analyze.py": 0,
+    "03_analysis/reproduce_proposal.py": 0,
+    "03_analysis/robustness.py": 0,
+    "03_analysis/history_sensitivity.py": 0,
+    "03_analysis/summarize.py": 0,
+    "03_analysis/figures.py": 0,
+    "tests/test_causality.py": 0,
+    "03_analysis/independent_audit.py": 0
+  }
+}
